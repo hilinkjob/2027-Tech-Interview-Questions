@@ -1501,6 +1501,32 @@
       "source_url": "https://prachub.com/interview-experiences/openai-machine-learning-engineer-interview-experience-prefix-matrix-products-and-streaming-entropy",
       "source_title": "OpenAI Machine Learning Engineer Interview Experience: Prefix Matrix Products and Streaming Entropy | PracHub",
       "date_added": "Jan 2"
+    },
+    {
+      "id": "data-28",
+      "role": "data",
+      "company": "DoorDash",
+      "track": "Product Data Scientist",
+      "round": "SQL + Product Case Study",
+      "question": "Four SQL questions of increasing difficulty (joins, grouping, filters, SUM, ROW_NUMBER), the last one editing a complex existing query. Product cases: (1) a new search ranking algorithm launched to 100% raised impressions +12% and merchant page clicks +15% but cut orders -3%, revenue -2% and CSAT -4%: what hypotheses, what extra data, roll back or keep monitoring, how would you design an experiment for your leading hypothesis, and which guardrail metrics would you watch? (2) A paid merchant priority placement pilot gave participants +40% impressions and +25% menu visits but only +2% orders, with small merchants reporting lower ROI: how do you measure true incremental value, how would you segment, and what would you change and A/B test? (3) Auto-starting meal prep on order acceptance cut delivery time by 2 minutes and lifted CSAT 5%, but merchant complaints spiked and small merchants lost 40% of impressions: which metrics would you investigate, how do you establish causality, and would you roll back, partially roll back or keep it?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (Data Science guide)",
+      "source_url": "https://prachub.com/interview-experiences/doordash-data-scientist-interview-with-four-sql-problems-and-a-case-4871",
+      "source_title": "DoorDash Data Scientist interview with four SQL problems and a case | PracHub",
+      "date_added": "Jan 2"
+    },
+    {
+      "id": "pm-22",
+      "role": "pm",
+      "company": "Uber",
+      "track": "Product Manager",
+      "round": "Senior PM Screen, Hiring Manager, JAM Session, Product Design, Tech Lead + Data Science Lead",
+      "question": "JAM session: design support for an autonomous vehicle. Product design: what is your favorite product and how would you improve it? Hiring manager: what is a recent growth area your current manager has mentioned, and how do you handle competing priorities from stakeholders? Tech lead: tell me about a time you faced a technical hurdle the engineering team highlighted, and a time you needed more solutions than engineering bandwidth allowed. Data science lead: your experimentation philosophy, the pros and cons of an A/B test versus a pre-post analysis, and walk through past A/B tests you ran.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prachub.com/interview-experiences/uber-product-manager-interview-seven-rounds-over-two-months-4689",
+      "source_title": "Uber Product Manager interview: seven rounds over two months | PracHub",
+      "date_added": "Jan 2"
     }
   ]
 }
