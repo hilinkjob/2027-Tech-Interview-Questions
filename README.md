@@ -19,17 +19,17 @@ Each role has its own page listing every question, newest first. Counts update w
 
 | [Software Engineering (SWE)](./roles/swe.md) | [Data Science & Analytics (Data)](./roles/data.md) | [Product Management (PM)](./roles/pm.md) | [Machine Learning & AI (ML)](./roles/ml.md) |
 | :---: | :---: | :---: | :---: |
-| 13 questions | 9 questions | 8 questions | 12 questions |
+| 13 questions | 10 questions | 9 questions | 12 questions |
 <!-- BROWSE_END -->
 
 <!-- UPDATE_LOG_START -->
 ## Daily Update Log
 
-This repository is updated **every day**. Latest addition: **Jan 2, 2027** — 2 questions (SWE 1 · DATA 0 · PM 0 · ML 1).
+This repository is updated **every day**. Latest addition: **Jan 2, 2027** — 4 questions (SWE 1 · DATA 1 · PM 1 · ML 1).
 
 | Date added | New questions | SWE | Data | PM | ML |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **Jan 2, 2027** | **2** | 1 | 0 | 0 | 1 |
+| **Jan 2, 2027** | **4** | 1 | 1 | 1 | 1 |
 | Jan 1, 2027 | 6 | 2 | 1 | 1 | 2 |
 | Dec 31, 2026 | 8 | 2 | 2 | 2 | 2 |
 | Dec 30, 2026 | 9 | 3 | 2 | 1 | 3 |
@@ -70,7 +70,7 @@ This repository is updated **every day**. Latest addition: **Jan 2, 2027** — 2
 Each table lists the company, role/track, interview round, a concise summary of the question, a related Linkjob AI guide (when one exists), and a link to real-time AI interview assistance. Click a section to expand it, or open the matching page from [Browse by Role](#browse-by-role).
 
 <!-- TABLE_START -->
-<p align="center"><sub>Last updated: <b>Jan 2, 2027</b> · 42 questions · SWE 13 · DATA 9 · PM 8 · ML 12</sub></p>
+<p align="center"><sub>Last updated: <b>Jan 2, 2027</b> · 44 questions · SWE 13 · DATA 10 · PM 9 · ML 12</sub></p>
 
 <details open>
 <summary><b>💻 Software Engineering (SWE)</b> — 13 questions</summary>
@@ -94,10 +94,11 @@ Each table lists the company, role/track, interview round, a concise summary of 
 </details>
 
 <details>
-<summary><b>📊 Data Science &amp; Analytics (Data)</b> — 9 questions</summary>
+<summary><b>📊 Data Science &amp; Analytics (Data)</b> — 10 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **DoorDash** | Product Data Scientist | SQL + Product Case Study | Four SQL questions of increasing difficulty (joins, grouping, filters, SUM, ROW_NUMBER), the last one editing a complex existing query. Product cases: (1) a new search ranking algorithm launched to 100% raised impressions +12% and merchant page clicks +15% but cut orders -3%, revenue -2% and CSAT -4%: what hypotheses, what extra data, roll back or keep monitoring, how would you design an experiment for your leading hypothesis, and which guardrail metrics would you watch? (2) A paid merchant priority placement pilot gave participants +40% impressions and +25% menu visits but only +2% orders, with small merchants reporting lower ROI: how do you measure true incremental value, how would you segment, and what would you change and A/B test? (3) Auto-starting meal prep on order acceptance cut delivery time by 2 minutes and lifted CSAT 5%, but merchant complaints spiked and small merchants lost 40% of impressions: which metrics would you investigate, how do you establish causality, and would you roll back, partially roll back or keep it? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Jan 2 |
 | **Robinhood** | Senior Data Scientist | Recruiter Screen + Technical/Product Interview | Combined technical and product interview: answer a SQL joins question and walk through a project where you used data to make a decision. Product case on a hypothetical Robinhood product: reason about its return on investment and how you would test the idea with an A/B experiment. (Onsite: four rounds - Product Analytics, Product Jam, SQL and Python, and Experimentation.) | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Jan 1 |
 | **Chime** | Data Scientist | SQL Round + Virtual Onsite | SQL round: given a users table (user ID, enrollment date, iOS or Android platform, web or mobile segment, operating cost) and a transactions table (transaction ID, date, amount), calculate day-seven (D7) retention, then rank the results with window functions and group them by platform. The virtual onsite had three parts: a cross-functional case study, a presentation using a deck prepared ahead of time, and an experimentation round. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 31 |
 | **Intuit** | Staff Data Scientist | Technical Screen + Onsite | Recruiter screen and hiring manager interview on past experience and projects. Technical screen: one SQL question and one Python (pandas) question (AI prompting was allowed), plus walking through an experiment or causal-inference project from scratch (or a toy mini case study if you have none). Onsite: (1) a one-hour presentation - self-introduction, a project presentation, and a craft demo built from a team-specific take-home data analysis assignment; (2) skip-level: a mini case tied to the team's work plus discussion of the take-home; (3) hiring manager: the team's current projects and more take-home discussion; (4) stakeholder: behavioral questions. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 31 |
@@ -111,10 +112,11 @@ Each table lists the company, role/track, interview round, a concise summary of 
 </details>
 
 <details>
-<summary><b>🧭 Product Management (PM)</b> — 8 questions</summary>
+<summary><b>🧭 Product Management (PM)</b> — 9 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Uber** | Product Manager | Senior PM Screen, Hiring Manager, JAM Session, Product Design, Tech Lead + Data Science Lead | JAM session: design support for an autonomous vehicle. Product design: what is your favorite product and how would you improve it? Hiring manager: what is a recent growth area your current manager has mentioned, and how do you handle competing priorities from stakeholders? Tech lead: tell me about a time you faced a technical hurdle the engineering team highlighted, and a time you needed more solutions than engineering bandwidth allowed. Data science lead: your experimentation philosophy, the pros and cons of an A/B test versus a pre-post analysis, and walk through past A/B tests you ran. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Jan 2 |
 | **Robinhood** | Product Manager | Analytical + Product Sense + Team Presentation | Analytical round: what metrics would you track for a Coinbase wallet? Product sense: evaluate Robinhood's prediction futures offering and walk through how you would research clearing and processing for those products at scale. Final round: present to the full team the project you are most proud of and your specific contributions. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Jan 1 |
 | **Datadog** | Product Manager | Four-Round Loop | Four rounds: (1) hiring manager: behavioral questions plus a metrics-related scenario; (2) analytical: a metrics question about Datadog's products - how would you improve or create a dashboard for a Datadog product like Bits AI? (3) engineering collaboration: tradeoffs and product depth on products you built, e.g., why did you choose an API vs an MCP server? (4) technical: system design - how would you design a WhatsApp feed? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 31 |
 | **American Express** | Product Manager | Phone Screen + Two 45-Minute Zoom Interviews | Product design: design an app for the AfroTech conference, write user stories, and explain how you would implement the most important features. Also discussed: product requirements, goal setting, and the difference between a product manager and a product owner. Behavioral: your career and an example of difficult work. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 31 |
